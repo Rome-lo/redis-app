@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(npx ng build:*)",
+      "Bash(dir:*)"
+    ]
+  }
+}
